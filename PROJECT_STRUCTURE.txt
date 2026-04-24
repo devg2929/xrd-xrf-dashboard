@@ -1,0 +1,16 @@
+Scientific Rock Dashboard Project
+
+Core dashboard file:
+- app.py
+
+Data files:
+- data/processed/samples.csv: one row per rock sample with metadata and auto-interpretation.
+- data/processed/xrf_long.csv: element-wise XRF composition, one row per sample-element.
+- data/processed/xrf_wide.csv: XRF composition as one row per sample and one column per element.
+- data/processed/xrd_peaks.csv: extracted XRD peak list for samples with XRD.
+- data/processed/xrd_summary.csv: XRD measurement metadata and strongest peak summaries.
+
+Assets:
+- assets/images/: rock images.
+- reports/xrf/: original XRF PDF reports.
+- reports/xrd/: original XRD Word reports.
